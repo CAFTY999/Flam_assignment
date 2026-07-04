@@ -17,7 +17,7 @@ We are given a file, xy_data.csv, containing 1500 (x, y) points that lie exactly
 
 The difficulty is that we are not told which t each point corresponds to, and the points are not listed in order of t. point 1 in the file may correspond to t = 41.2, and row 2 may correspond to t = 7.9
 
-## 2. Approach 1 (main): Radius-Invariant Decoupling
+## 2. Approach 1 (main): Radius-Invariant
 
 ### 2.1 Rearranging equations
 
