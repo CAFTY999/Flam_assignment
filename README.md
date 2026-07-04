@@ -1,6 +1,6 @@
 # Curve Fitting Problem
 
-This README explains the problem and two independent solution approaches, starting from the basics.
+This README explains the problem and two independent solution approaches
 
 ## 1. About the problem
 
